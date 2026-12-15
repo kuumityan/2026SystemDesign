@@ -1,0 +1,34 @@
+@startuml
+left to right direction
+
+actor "Student" as student
+
+package "el-Campus" {
+    usecase "授業資料の閲覧" as e1
+    usecase "小テスト" as e2
+    usecase "課題提出" as e3
+    usecase "お知らせ閲覧" as e4
+    usecase "授業アンケート" as e5
+}
+
+package "UNIVERSAL PASSPORT" {
+    usecase "履修登録" as u1
+    usecase "時間割確認" as u2
+    usecase "成績確認" as u3
+    usecase "シラバス閲覧" as u4
+    usecase "休講情報の確認" as u5
+}
+
+student --> e1
+student --> e2
+student --> e3
+student --> e4
+student --> e5
+
+student --> u1
+student --> u2
+student --> u3
+student --> u4
+student --> u5
+
+@enduml
