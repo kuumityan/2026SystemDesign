@@ -1,0 +1,11 @@
+@startuml
+participant Client
+participant Server
+database Database
+
+Client -> Server: データを要求
+Server -> Database: データを問い合わせ
+Database --> Server: 結果を返す
+Server --> Client: 取得したデータを返す
+
+@enduml
